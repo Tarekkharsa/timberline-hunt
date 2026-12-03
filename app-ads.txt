@@ -1,0 +1,4 @@
+# app-ads.txt for Timberline Hunt (IAB Tech Lab app-ads.txt). PLACEHOLDER until the AdMob account exists.
+# Replace the example line below with the line AdMob shows (AdMob > Apps > View all apps > app-ads.txt) and remove its "#".
+# It must also be at the top of the developer website named in Play: see store/OWNER-STEPS.md, step 9.
+# google.com, pub-0000000000000000, DIRECT, f08c47fec0942fa0

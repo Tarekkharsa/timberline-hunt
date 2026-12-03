@@ -1,0 +1,211 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Timberline Hunt Privacy Policy</title>
+<!--
+  PLACEHOLDER: before this page is used in Play Console, replace every CONTACT_EMAIL (two in English, two in Arabic, in the Contact sections)
+  with the game's public support address, the same one given in Play Console. tools/pages.mjs warns while it is here.
+  Kept true to the code of round 37 (src/net.js, src/mp.js, src/money.js, android/). Change it before releasing any
+  version that sends something new.
+-->
+<style>
+  :root { --bg: #f6f3ec; --ink: #1d1f1a; --dim: #5c5f55; --line: #d9d3c4; --accent: #b5480b; --mark: #fff1a8; }
+  @media (prefers-color-scheme: dark) { :root { --bg: #10140e; --ink: #ece6d6; --dim: #a8a493; --line: #2e3329; --accent: #f26a1b; --mark: #5a4a00; } }
+  html { background: var(--bg); }
+  body { margin: 0 auto; max-width: 720px; padding: 32px 16px 64px; background: var(--bg); color: var(--ink); font: 17px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans Arabic", sans-serif; overflow-wrap: anywhere; }
+  h1 { font-size: 28px; line-height: 1.2; margin: 0 0 4px; }
+  h2 { font-size: 19px; margin: 28px 0 6px; }
+  p, li { margin: 6px 0; }
+  .meta { color: var(--dim); font-size: 15px; margin-bottom: 24px; }
+  a { color: var(--accent); }
+  hr { border: 0; border-top: 1px solid var(--line); margin: 48px 0; }
+  code { font-size: 15px; }
+  .ph { background: var(--mark); padding: 0 4px; border-radius: 3px; }
+  [dir=rtl] { font-family: "Noto Sans Arabic", "Geeza Pro", Tahoma, system-ui, sans-serif; }
+  nav { font-size: 15px; margin-bottom: 20px; }
+</style>
+</head>
+<body>
+<nav><a href="#en">English</a> · <a href="#ar">العربية</a></nav>
+
+<section id="en">
+<h1>Timberline Hunt Privacy Policy</h1>
+<p class="meta">Last updated 1 December 2026, for Timberline Hunt 1.0 · the Android app (com.timberlinehunt.game) and the same game on the web</p>
+
+<h2>In short</h2>
+<ul>
+  <li>There is no account and no sign-in. We (the developer) run no server and receive no data about you.</li>
+  <li>Your progress and settings are saved on your device.</li>
+  <li><b>Hunt Together</b> (playing online with friends) sends your game through public relay servers and, where it can, straight to the other players. Those servers and players can see your IP address.</li>
+  <li><b>Reward videos</b> come from Google AdMob, which collects device identifiers such as the advertising ID. Where the law asks for it, you are asked for consent first.</li>
+  <li><b>Purchases</b> are handled by Google Play. We never see your payment details.</li>
+</ul>
+
+<h2>What stays on your device</h2>
+<ul>
+  <li>Your progress (coins, rank, levels, guns, trophies, training stars), your settings (language, controls, graphics, sound) and your hunter name are saved in the app's private storage on your device. We cannot see them.</li>
+  <li>Uninstalling the app or clearing its data deletes them for good. Packs you bought come back from Google Play; coins and progress do not.</li>
+  <li>If Android's own backup is on for your phone, Android may include this save in your personal backup with Google, under your Google account and Google's terms. We have no access to that backup.</li>
+</ul>
+
+<h2>Hunt Together (playing online)</h2>
+<p>Nothing is sent until you open Hunt Together and create or join a room. Then:</p>
+<ul>
+  <li><b>What the other players in the room see:</b> your hunter name (the name you type, up to 16 characters: do not use your real name if you prefer not to), where your hunter is and what it does in the hunt (moves, shots, animals taken, score), the gun you carry, your rank and the game version, and the quick chat phrases you send.</li>
+  <li><b>Quick chat</b> is a fixed list of phrases (such as "Good shot" or "Wait for me"). You cannot type free text into it.</li>
+  <li><b>Direct link:</b> where the networks allow it, your device connects straight to the other players' devices (WebRTC). Their devices then see your IP address, as in any online game. To find that route, your device asks public STUN servers run by Google and Cloudflare, which see your IP address.</li>
+  <li><b>Relays:</b> to find each other, and whenever a direct link cannot open, the game's messages travel through public servers run by other organisations: the MQTT brokers HiveMQ (broker.hivemq.com), EMQX (broker.emqx.io) and Eclipse Mosquitto (test.mosquitto.org), and the Nostr relays relay.primal.net, relay.snort.social, nos.lol, nostr.mom and relay.damus.io. These servers see your IP address, the time and the size of the messages. The messages are encrypted with a key made from the six-letter room code, so the servers cannot read the game, the hunter names or the chat. Anyone who has the room code can join the room, so share it only with the people you want to play with.</li>
+  <li>We do not run, control or have access to any of these servers or their logs. Each has its own terms and privacy policy. Messages on the Nostr relays are sent as short-lived events, which relays pass on and do not store.</li>
+  <li><b>Paste and Share:</b> the room screen reads your clipboard only when you tap Paste (to fill in a code), and Share opens your phone's own share sheet with the room code or challenge text. Both stay on your device unless you send them.</li>
+</ul>
+
+<h2>Reward videos (Google AdMob)</h2>
+<ul>
+  <li>The game can offer short videos that you choose to watch for in-game coins. No video plays unless you tap to watch it, and no ads interrupt a hunt.</li>
+  <li>The videos come from Google AdMob, part of Google. The AdMob software in the app may contact Google when the app starts (to check consent and get a video ready), even if you never watch one.</li>
+  <li>According to Google's own disclosure, AdMob collects: the <b>advertising ID</b> and other device or app identifiers, your <b>IP address</b> (from which an approximate location can be worked out), <b>app interactions</b> (such as app launches and taps on ads), <b>diagnostics</b> (such as crash logs and performance data) and information about the ads shown. Google uses it to show ads, measure them, prevent fraud and abuse and, where you allow it, to personalise ads. Google, not us, receives this data.</li>
+  <li><b>Consent:</b> where the law asks for it (for example in the European Economic Area, the United Kingdom and Switzerland), the game shows Google's consent form (Google's User Messaging Platform) before any ad is requested. You can change your choice at any time in the game's Settings under "Privacy options" (shown where consent applies).</li>
+  <li>The game asks Google only for ads suitable for teenagers (rated Teen or lower).</li>
+  <li>You can reset or delete your advertising ID in your phone's settings (on most phones: Settings &gt; Privacy &gt; Ads, or Settings &gt; Google &gt; Ads).</li>
+  <li>How Google uses data from apps that use its services: <a href="https://policies.google.com/technologies/partner-sites">policies.google.com/technologies/partner-sites</a>. Google's privacy policy: <a href="https://policies.google.com/privacy">policies.google.com/privacy</a>.</li>
+</ul>
+
+<h2>Purchases (Google Play Billing)</h2>
+<ul>
+  <li>Packs are bought through Google Play. Google handles the payment and keeps your purchase history under your Google account. We never see your card or payment details.</li>
+  <li>Google tells the app which packs your Google account owns (the product, an order number and a purchase token), so that the game can unlock them and give them back after a reinstall. This stays between your device and Google Play.</li>
+  <li>Google Play's terms and <a href="https://policies.google.com/privacy">Google's privacy policy</a> apply to purchases.</li>
+</ul>
+
+<h2>Google Play rating card</h2>
+<p>After some levels the game may ask Google Play to show its "rate this app" card. Google decides whether to show it, and handles any rating you give.</p>
+
+<h2>What we do not do</h2>
+<ul>
+  <li>No account, no sign-in, no analytics or tracking of our own, and no server of our own.</li>
+  <li>We do not sell any data, and we do not receive any of the data described above.</li>
+  <li>The game does not ask for your location (GPS), contacts, photos, camera or microphone.</li>
+</ul>
+
+<h2>Permissions in the Android app</h2>
+<ul>
+  <li><b>Internet</b> and <b>network state</b>: for Hunt Together, reward videos and purchases. Hunting alone works without them.</li>
+  <li><b>Vibration</b>: short vibrations for shots and hits. It can be switched off in Settings.</li>
+  <li><b>Advertising ID</b> (<code>AD_ID</code>): added by Google's ad software, for the reward videos.</li>
+  <li><b>Google Play billing</b>: for purchases.</li>
+</ul>
+
+<h2>The web version</h2>
+<p>The same game is also published as a web page on GitHub Pages. There, GitHub serves the page (and, as any web host, sees your IP address: <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub's privacy statement</a>), and the fonts come from Google Fonts. The web version has no ads and no purchases. Its saves are kept in your browser's storage. Hunt Together works there as described above.</p>
+
+<h2>Children</h2>
+<p>Timberline Hunt shows realistic hunting of animals, including wounds and blood. It is made for players aged 16 and over and is not directed at children under 13. We do not knowingly collect personal information from children. If you are a parent and have a question, write to us at the address below.</p>
+
+<h2>Your choices</h2>
+<ul>
+  <li>Do not open Hunt Together if you do not want anything sent for it.</li>
+  <li>Change your ad consent in Settings &gt; Privacy options, and reset or delete your advertising ID in your phone's settings.</li>
+  <li>Delete everything on your device by clearing the app's data or uninstalling it.</li>
+  <li>For data held by Google (AdMob, Google Play), use your Google account's settings or contact Google. We hold no data about you to show, change or delete.</li>
+</ul>
+
+<h2>Changes to this policy</h2>
+<p>If a new version of the game sends anything new, this page and the app's Data safety section on Google Play are updated before that version is released. The date at the top shows the last change.</p>
+
+<h2>Contact</h2>
+<p>Questions about this policy: <a href="mailto:CONTACT_EMAIL" class="ph">CONTACT_EMAIL</a> <span class="ph">(placeholder: the support address goes here)</span></p>
+</section>
+
+<hr>
+
+<section id="ar" dir="rtl" lang="ar">
+<h1>سياسة الخصوصية للعبة Timberline Hunt</h1>
+<p class="meta">آخر تحديث 1 ديسمبر 2026، للإصدار Timberline Hunt 1.0 · تطبيق أندرويد (<span dir="ltr">com.timberlinehunt.game</span>) ونسخة اللعبة نفسها على الويب</p>
+
+<h2>باختصار</h2>
+<ul>
+  <li>لا يوجد حساب ولا تسجيل دخول. نحن (المطوّر) لا نشغّل أي خادم ولا نتلقى أي بيانات عنك.</li>
+  <li>يُحفظ تقدّمك وإعداداتك على جهازك.</li>
+  <li><b>الصيد معًا</b> (اللعب مع الأصدقاء عبر الإنترنت) يرسل لعبتك عبر خوادم وسيطة عامة، ومباشرة إلى اللاعبين الآخرين متى أمكن. هذه الخوادم واللاعبون يمكنهم رؤية عنوان IP الخاص بك.</li>
+  <li><b>فيديوهات المكافأة</b> تأتي من Google AdMob، الذي يجمع معرّفات الجهاز مثل معرّف الإعلانات. وحيث يشترط القانون ذلك، تُسأل عن موافقتك أولًا.</li>
+  <li><b>المشتريات</b> تتم عبر Google Play، ولا نرى بيانات الدفع الخاصة بك أبدًا.</li>
+</ul>
+
+<h2>ما يبقى على جهازك</h2>
+<ul>
+  <li>تقدّمك (العملات، الرتبة، المراحل، الأسلحة، الجوائز، نجوم التدريب) وإعداداتك (اللغة، التحكم، الرسومات، الصوت) واسم الصياد الخاص بك تُحفظ في مساحة التخزين الخاصة بالتطبيق على جهازك، ولا يمكننا الاطلاع عليها.</li>
+  <li>حذف التطبيق أو مسح بياناته يحذفها نهائيًا. الحزم التي اشتريتها تعود من Google Play، أما العملات والتقدّم فلا تعود.</li>
+  <li>إذا كان النسخ الاحتياطي الخاص بنظام أندرويد مفعّلًا على هاتفك، فقد يضم أندرويد هذا الحفظ إلى نسختك الاحتياطية الشخصية لدى Google، ضمن حسابك وبموجب شروط Google. لا يمكننا الوصول إلى هذه النسخة.</li>
+</ul>
+
+<h2>الصيد معًا (اللعب عبر الإنترنت)</h2>
+<p>لا يُرسل شيء حتى تفتح «الصيد معًا» وتنشئ غرفة أو تنضم إليها. عندها:</p>
+<ul>
+  <li><b>ما يراه اللاعبون الآخرون في الغرفة:</b> اسم الصياد الخاص بك (الاسم الذي تكتبه، حتى 16 حرفًا: لا تستخدم اسمك الحقيقي إن كنت تفضّل ذلك)، ومكان صيادك وما يفعله في الصيد (الحركة، الطلقات، الحيوانات المصطادة، النقاط)، والسلاح الذي تحمله، ورتبتك، وإصدار اللعبة، وعبارات الرسائل السريعة التي ترسلها.</li>
+  <li><b>الرسائل السريعة</b> قائمة ثابتة من العبارات (مثل «رمية موفّقة» أو «انتظرني»)، ولا يمكنك كتابة نص حر فيها.</li>
+  <li><b>الاتصال المباشر:</b> حيث تسمح الشبكات، يتصل جهازك مباشرة بأجهزة اللاعبين الآخرين (WebRTC)، فترى أجهزتهم عنوان IP الخاص بك كما في أي لعبة على الإنترنت. ولإيجاد هذا المسار يسأل جهازك خوادم STUN عامة تديرها Google وCloudflare، وهي ترى عنوان IP الخاص بك.</li>
+  <li><b>الخوادم الوسيطة:</b> ليجد اللاعبون بعضهم، وكلما تعذّر الاتصال المباشر، تمر رسائل اللعبة عبر خوادم عامة تديرها جهات أخرى: خوادم MQTT وهي HiveMQ (<span dir="ltr">broker.hivemq.com</span>) وEMQX (<span dir="ltr">broker.emqx.io</span>) وEclipse Mosquitto (<span dir="ltr">test.mosquitto.org</span>)، وخوادم Nostr وهي <span dir="ltr">relay.primal.net</span> و<span dir="ltr">relay.snort.social</span> و<span dir="ltr">nos.lol</span> و<span dir="ltr">nostr.mom</span> و<span dir="ltr">relay.damus.io</span>. ترى هذه الخوادم عنوان IP الخاص بك ووقت الرسائل وحجمها. الرسائل مشفّرة بمفتاح مأخوذ من رمز الغرفة المكوّن من ستة أحرف، فلا تستطيع الخوادم قراءة اللعبة ولا أسماء الصيادين ولا الرسائل. كل من يعرف رمز الغرفة يستطيع الانضمام إليها، فشاركه فقط مع من تريد اللعب معهم.</li>
+  <li>نحن لا نشغّل هذه الخوادم ولا نتحكم بها ولا نصل إلى سجلاتها. لكل منها شروطه وسياسة خصوصيته. الرسائل على خوادم Nostr تُرسل كأحداث قصيرة العمر تمرّرها الخوادم ولا تخزّنها.</li>
+  <li><b>اللصق والمشاركة:</b> شاشة الغرفة تقرأ الحافظة فقط عندما تضغط «لصق» (لإدخال الرمز)، و«مشاركة» تفتح قائمة المشاركة في هاتفك مع رمز الغرفة أو نص التحدي. يبقى كلاهما على جهازك ما لم ترسله أنت.</li>
+</ul>
+
+<h2>فيديوهات المكافأة (Google AdMob)</h2>
+<ul>
+  <li>قد تعرض اللعبة مقاطع فيديو قصيرة تختار مشاهدتها مقابل عملات داخل اللعبة. لا يُعرض أي فيديو إلا إذا ضغطت لمشاهدته، ولا إعلانات تقطع الصيد.</li>
+  <li>الفيديوهات من Google AdMob، وهي جزء من Google. قد يتصل برنامج AdMob داخل التطبيق بـ Google عند تشغيل التطبيق (للتحقق من الموافقة وتجهيز فيديو)، حتى لو لم تشاهد أي فيديو.</li>
+  <li>بحسب ما تعلنه Google نفسها، يجمع AdMob: <b>معرّف الإعلانات</b> ومعرّفات أخرى للجهاز أو التطبيق، و<b>عنوان IP</b> الخاص بك (الذي يمكن أن يُستنتج منه موقع تقريبي)، و<b>التفاعل مع التطبيق</b> (مثل تشغيل التطبيق والضغط على الإعلانات)، و<b>بيانات التشخيص</b> (مثل سجلات الأعطال وبيانات الأداء)، ومعلومات عن الإعلانات المعروضة. تستخدمها Google لعرض الإعلانات وقياسها ومنع الاحتيال والإساءة، ولتخصيص الإعلانات إذا سمحت بذلك. Google، لا نحن، هي التي تتلقى هذه البيانات.</li>
+  <li><b>الموافقة:</b> حيث يشترط القانون ذلك (مثل المنطقة الاقتصادية الأوروبية والمملكة المتحدة وسويسرا)، تعرض اللعبة نموذج الموافقة الخاص بـ Google (منصة User Messaging Platform) قبل طلب أي إعلان. يمكنك تغيير اختيارك في أي وقت من إعدادات اللعبة تحت «خيارات الخصوصية» (تظهر حيث تنطبق الموافقة).</li>
+  <li>تطلب اللعبة من Google إعلانات مناسبة للمراهقين فقط (تصنيف Teen أو أقل).</li>
+  <li>يمكنك إعادة تعيين معرّف الإعلانات أو حذفه من إعدادات هاتفك (في معظم الهواتف: الإعدادات &gt; الخصوصية &gt; الإعلانات، أو الإعدادات &gt; Google &gt; الإعلانات).</li>
+  <li>كيف تستخدم Google البيانات من التطبيقات التي تستخدم خدماتها: <a href="https://policies.google.com/technologies/partner-sites" dir="ltr">policies.google.com/technologies/partner-sites</a>. سياسة خصوصية Google: <a href="https://policies.google.com/privacy" dir="ltr">policies.google.com/privacy</a>.</li>
+</ul>
+
+<h2>المشتريات (Google Play Billing)</h2>
+<ul>
+  <li>تُشترى الحزم عبر Google Play. تتولى Google الدفع وتحتفظ بسجل مشترياتك ضمن حسابك في Google. لا نرى أبدًا بطاقتك أو بيانات الدفع.</li>
+  <li>تخبر Google التطبيق بالحزم التي يملكها حسابك (المنتج ورقم الطلب ورمز الشراء)، لتفتحها اللعبة وتعيدها بعد إعادة التثبيت. يبقى ذلك بين جهازك وGoogle Play.</li>
+  <li>تنطبق شروط Google Play و<a href="https://policies.google.com/privacy">سياسة خصوصية Google</a> على المشتريات.</li>
+</ul>
+
+<h2>بطاقة التقييم في Google Play</h2>
+<p>بعد بعض المراحل قد تطلب اللعبة من Google Play عرض بطاقة «قيّم هذا التطبيق». تقرر Google ما إذا كانت ستعرضها، وتتولى أي تقييم تعطيه.</p>
+
+<h2>ما لا نفعله</h2>
+<ul>
+  <li>لا حساب، ولا تسجيل دخول، ولا أدوات تحليل أو تتبّع خاصة بنا، ولا خادم خاص بنا.</li>
+  <li>لا نبيع أي بيانات، ولا نتلقى أيًا من البيانات المذكورة أعلاه.</li>
+  <li>لا تطلب اللعبة موقعك (GPS) ولا جهات اتصالك ولا صورك ولا الكاميرا ولا الميكروفون.</li>
+</ul>
+
+<h2>الأذونات في تطبيق أندرويد</h2>
+<ul>
+  <li><b>الإنترنت</b> و<b>حالة الشبكة</b>: للصيد معًا وفيديوهات المكافأة والمشتريات. الصيد وحدك يعمل دونها.</li>
+  <li><b>الاهتزاز</b>: اهتزازات قصيرة عند الإطلاق والإصابة، ويمكن إيقافها من الإعدادات.</li>
+  <li><b>معرّف الإعلانات</b> (<code dir="ltr">AD_ID</code>): يضيفه برنامج الإعلانات من Google، لفيديوهات المكافأة.</li>
+  <li><b>الفوترة في Google Play</b>: للمشتريات.</li>
+</ul>
+
+<h2>نسخة الويب</h2>
+<p>اللعبة نفسها منشورة أيضًا كصفحة ويب على GitHub Pages. هناك يقدّم GitHub الصفحة (ويرى عنوان IP الخاص بك كأي خادم ويب: <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">بيان الخصوصية من GitHub</a>)، وتأتي الخطوط من Google Fonts. نسخة الويب بلا إعلانات وبلا مشتريات، وتُحفظ بياناتها في متصفحك. والصيد معًا يعمل فيها كما هو موصوف أعلاه.</p>
+
+<h2>الأطفال</h2>
+<p>تعرض Timberline Hunt صيد الحيوانات بشكل واقعي بما في ذلك الجروح والدم. اللعبة مصممة للاعبين من عمر 16 عامًا فما فوق، وغير موجهة للأطفال دون 13 عامًا. لا نجمع عن قصد أي معلومات شخصية من الأطفال. إذا كنت وليّ أمر ولديك سؤال، راسلنا على العنوان أدناه.</p>
+
+<h2>خياراتك</h2>
+<ul>
+  <li>لا تفتح «الصيد معًا» إذا كنت لا تريد إرسال أي شيء من أجله.</li>
+  <li>غيّر موافقتك على الإعلانات من الإعدادات &gt; خيارات الخصوصية، وأعد تعيين معرّف الإعلانات أو احذفه من إعدادات هاتفك.</li>
+  <li>احذف كل شيء على جهازك بمسح بيانات التطبيق أو حذفه.</li>
+  <li>للبيانات التي تحتفظ بها Google (AdMob وGoogle Play)، استخدم إعدادات حسابك في Google أو تواصل مع Google. نحن لا نحتفظ بأي بيانات عنك لنعرضها أو نغيّرها أو نحذفها.</li>
+</ul>
+
+<h2>التغييرات على هذه السياسة</h2>
+<p>إذا كان إصدار جديد من اللعبة يرسل شيئًا جديدًا، فسنحدّث هذه الصفحة وقسم أمان البيانات في Google Play قبل إصدار تلك النسخة. التاريخ في الأعلى يبيّن آخر تغيير.</p>
+
+<h2>التواصل</h2>
+<p>للاستفسار عن هذه السياسة: <a href="mailto:CONTACT_EMAIL" dir="ltr" class="ph">CONTACT_EMAIL</a> <span class="ph">(عنوان مؤقت: يوضع هنا عنوان الدعم)</span></p>
+</section>
+</body>
+</html>
