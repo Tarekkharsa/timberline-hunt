@@ -33,5 +33,13 @@ try { await run(); requestAnimationFrame(tick); } catch (e) { say('Could not sta
 // on a phone the first tap takes the whole screen, lying on its side
 if (!hold && matchMedia('(pointer: coarse)').matches && !matchMedia('(display-mode: fullscreen),(display-mode: standalone)').matches) for (const [x, once] of [[c, true], [sign, false]]) x.addEventListener('pointerup', () => (document.fullscreenElement ? Promise.resolve() : document.documentElement.requestFullscreen?.({ navigationUI: 'hide' }) ?? Promise.reject()).then(() => screen.orientation?.lock?.('landscape')).catch(() => {}), { once });
 // kept on the machine: opens without a network from the second time on (?keep: also on this Mac's own little server, for tests)
-if ('serviceWorker' in navigator && (location.protocol === 'https:' || /[?&]keep/.test(location.search))) navigator.serviceWorker.register('sw.js').then(() => navigator.serviceWorker.ready).then((r) => { const tell = () => r.active.postMessage(performance.getEntriesByType('resource').map((x) => x.name)); tell(); setTimeout(tell, 20000); }).catch(() => {});
+if ('serviceWorker' in navigator && (location.protocol === 'https:' || /[?&]keep/.test(location.search))) {
+  const W = navigator.serviceWorker; let reg = null, asked = -1e9, seen = performance.now(), quiet = seen; for (const n of ['pointerdown', 'pointermove', 'keydown', 'wheel']) addEventListener(n, () => { quiet = performance.now(); }, { capture: true, passive: true });
+  W.register('sw.js').then((r) => { reg = r; return W.ready; }).then((r) => { const tell = () => r.active.postMessage(performance.getEntriesByType('resource').map((x) => x.name)); tell(); setTimeout(tell, 20000); }).catch(() => {});
+  // a newer version lies ready: it is taken at home while nobody touches anything, never in a hunt or a level (sw.js); also when this one cannot start or broke
+  setInterval(() => { const t = performance.now(); if (reg?.waiting && W.controller && !document.hidden && t - quiet > 2500 && t - asked > 30000 && (broken || window.__ready === 'failed' || (window.__ready ? going?.get(0) === 8 : t > 60000))) { asked = t; reg.waiting.postMessage('go'); } }, 1000);
+  W.addEventListener('controllerchange', () => { if (performance.now() - asked < 10000) location.reload(); });
+  // a page that stays open for days (on the home screen) asks for a newer one when it is looked at again
+  document.addEventListener('visibilitychange', () => { const t = performance.now(); if (!document.hidden && reg && t - seen > 1800000) { seen = t; reg.update().catch(() => {}); } });
+}
 </script></html>
