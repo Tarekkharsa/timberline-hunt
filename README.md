@@ -2,4 +2,4 @@
 
 Play: https://tarekkharsa.github.io/timberline-hunt/
 
-Build 0.86.2. Hunting together works here and in the Android app, in the same rooms.
+Build 0.4.5. The game before it: https://tarekkharsa.github.io/timberline-hunt/old/
