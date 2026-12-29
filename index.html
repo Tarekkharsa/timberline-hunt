@@ -20,7 +20,7 @@ const ends = (...w) => {
   ['b', 'p', 'button'].forEach((n, i) => { x.querySelector(n).textContent = w[i]; }); x.querySelector('button').onclick = () => location.reload(); document.body.append(x);
 };
 // a phone held upright in its browser: the game lies on its side, and says so; a hunt stops meanwhile
-const upright = matchMedia('(orientation:portrait) and (pointer:coarse)'), sign = document.getElementById('turn'), turns = () => { const w = arabic ? 'أدِر هاتفك بالعرض' : 'Turn your phone sideways'; if (sign.textContent.trim() !== w) { sign.lastChild.textContent = w; sign.dir = arabic ? 'rtl' : 'ltr'; } if (upright.matches && going?.get(0) === 2) for (const d of [1, 0]) going.e.app_key(going.g, 128, d); };
+const upright = matchMedia('(orientation:portrait) and (pointer:coarse)'), sign = document.getElementById('turn'), turns = () => { const w = arabic ? 'أدِر الشاشة بالعرض' : 'Turn the screen sideways'; if (sign.textContent.trim() !== w) { sign.lastChild.textContent = w; sign.dir = arabic ? 'rtl' : 'ltr'; } if (upright.matches && going?.get(0) === 2) for (const d of [1, 0]) going.e.app_key(going.g, 128, d); };
 turns(); upright.addEventListener?.('change', turns);
 // the screen's own beat, by the times it calls at (a quarter of them came no later than this; two beats where they are very short); a thumb's screen is taken for 60 a second
 const gaps = [], beats = (a, t) => { if (a.seen) gaps.push(t - a.seen); a.seen = t; if (gaps.length < 60) return; const b = gaps.sort((x, y) => x - y)[15]; gaps.length = 0; a.beat = matchMedia('(pointer: coarse)').matches || b > 40 ? 0 : b < 10 ? b * 2 : b; };
