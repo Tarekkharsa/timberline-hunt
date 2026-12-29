@@ -2,4 +2,4 @@
 
 Play: https://tarekkharsa.github.io/timberline-hunt/
 
-Build 0.4.16. The game before it: https://tarekkharsa.github.io/timberline-hunt/old/
+Build 0.4.17. The game before it: https://tarekkharsa.github.io/timberline-hunt/old/
